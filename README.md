@@ -1,7 +1,7 @@
 
-# Gowri Krishna B.M. | Cybersecurity Portfolio
+# Gowri Krishna B.M. | Portfolio
 
-Welcome to my cybersecurity portfolio! I am a Computer Science graduate interested in **Cybersecurity, Security Operations (SOC), and Defensive Security**.
+Welcome to my portfolio! I am a Computer Science graduate interested in **Cybersecurity, Security Operations (SOC), and Defensive Security**.
 
 This portfolio showcases my cybersecurity projects, technical skills, certifications, and continuous learning journey as I work towards an entry-level SOC Analyst or Junior Security Analyst role.
 

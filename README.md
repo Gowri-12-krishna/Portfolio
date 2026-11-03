@@ -1,45 +1,69 @@
-# Cybersecurity Portfolio — Starter Website
 
-A responsive, dark SOC-inspired portfolio for an entry-level cybersecurity candidate. Built with plain HTML, CSS, and JavaScript; no framework, build tools, paid hosting, or database required.
+# Gowri Krishna B.M. | Cybersecurity Portfolio
 
-## Files
-- `index.html` — page content and sections
-- `styles.css` — responsive dark theme and visual styling
-- `script.js` — mobile navigation and interactive project-outline modals
+Welcome to my cybersecurity portfolio! I am a Computer Science graduate interested in **Cybersecurity, Security Operations (SOC), and Defensive Security**.
 
-## Run locally
-1. Extract the ZIP.
-2. Open `index.html` in a browser.
-3. For a more realistic local preview, open the folder in VS Code and use the Live Server extension if you have it installed. It is optional.
+This portfolio showcases my cybersecurity projects, technical skills, certifications, and continuous learning journey as I work towards an entry-level SOC Analyst or Junior Security Analyst role.
 
-## Customize before publishing
-Search the files for:
-- `Gowri Krishna B.M.` — update if you want a different display name.
-- `your.email@example.com` — replace with your professional email.
-- `https://www.linkedin.com/` and `https://github.com/` — replace with your real profile URLs.
-- Resume link — add a PDF link or file once your resume is ready.
-- Certifications — add official verification links only if available.
-- Project statuses — do not mark planned projects as completed until you have performed the lab and added your own findings.
+## About Me
 
-## Important portfolio integrity notes
-- Project illustrations are mock UI, not evidence of completed investigations.
-- Sample alert wording is simulated. Do not imply that these are live security alerts or production monitoring.
-- Use training datasets or logs you are authorized to access. Redact personal, company, and secret data from screenshots.
-- Never publish passwords, API keys, private IP details from an organization, personal contact details you do not want public, or sensitive logs.
+- **Education:** B.Tech in Computer Science
+- **Career Interest:** SOC Analysis | Blue Team | Defensive Security
+- **Focus Areas:** Security Monitoring, Network Traffic Analysis, Incident Investigation
+- **Currently Learning:** SIEM Monitoring, Linux, Python, and Threat Detection
 
-## Publish for free with GitHub Pages
-1. Create/sign in to a GitHub account.
-2. Create a new public repository named `cybersecurity-portfolio` (or `YOUR-USERNAME.github.io` for a user-site repository).
-3. Upload `index.html`, `styles.css`, `script.js`, and this README at the repository root. Do not upload the ZIP itself as the only file.
-4. In the repository, open **Settings → Pages**.
-5. Under build/deployment, select **Deploy from a branch**, choose `main` and `/(root)`, then Save.
-6. Wait for the Pages deployment to finish. Your site URL will be shown in Settings → Pages.
-7. Open the published URL on both mobile and desktop. If you make changes, commit the updated files and wait for redeployment.
+## Technical Skills
 
-## Suggested first practical project
-Complete the Security Alert Investigation lab outline:
-1. Create or use a fictional authentication log sample.
-2. Write a small timeline and identify what is known vs. unknown.
-3. Explain severity and possible false positives.
-4. Write a one-page analyst handoff.
-5. Add a project report and screenshots of your own work.
+| Category | Skills |
+|---|---|
+| Security | Security Fundamentals, Threat Analysis, Incident Response Concepts |
+| Tools | Wireshark, Splunk |
+| Operating Systems | Linux Fundamentals |
+| Networking | TCP/IP, DNS, Network Traffic Analysis |
+| Programming | Python Fundamentals |
+| Web Technologies | HTML, CSS, JavaScript |
+
+## Cybersecurity Projects
+
+### 1. Security Alert Investigation
+- Investigated simulated authentication logs using Splunk.
+- Examined repeated failed login attempts and suspicious authentication patterns.
+- Identified source IP activity, targeted accounts, and failure reasons.
+- Documented investigation findings and observations.
+
+### 2. Wireshark Traffic Review
+- Analyzed network traffic using Wireshark.
+- Examined DNS queries and responses, TCP communication, and packet details.
+- Observed network communication patterns and protocol behaviour.
+- Documented findings from packet-level analysis.
+
+### 3. Splunk Monitoring Dashboard
+- Created a Splunk dashboard using authentication log data.
+- Developed KPI panels and investigation panels.
+- Visualized failed login activity, source IPs, targeted accounts, and failure reasons.
+- Practised presenting security information through SIEM dashboards.
+
+**Note:** The authentication logs used in these projects are simulated training data, not live production security events.
+
+## Certifications
+
+- **Google Cybersecurity Professional Certificate** — Completed
+- **Python for Cybersecurity** — Completed
+
+## Tools & Technologies
+
+`Wireshark` `Splunk` `Linux` `Python` `HTML` `CSS` `JavaScript` `Git` `GitHub`
+
+## Portfolio Website
+
+[Visit My Portfolio](https://Gowri-12-krishna.github.io/Portfolio/)
+
+## Connect With Me
+
+- **GitHub:** [Gowri-12-krishna](https://github.com/Gowri-12-krishna)
+- **LinkedIn:** [linkedin.com/in/gowrikrishnabm](https://www.linkedin.com/in/gowrikrishnabm/)
+- **Email:** [krishnagowri366@gmail.com](mailto:krishnagowri366@gmail.com)
+
+---
+
+*I believe in continuous learning, hands-on practice, evidence-based investigation, and building practical skills in defensive cybersecurity.*

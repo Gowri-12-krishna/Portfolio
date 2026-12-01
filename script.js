@@ -87,10 +87,3 @@ document.getElementById('modalDone').addEventListener('click', closeModal);
 modal.addEventListener('click', event => { if (event.target === modal) closeModal(); });
 document.addEventListener('keydown', event => { if (event.key === 'Escape' && !modal.hidden) closeModal(); });
 
-// CUSTOMIZE THESE LINKS before publishing. Keep the mailto address aligned with your public email.
-const portfolioContact = {
-  email: 'your.email@example.com',
-  linkedin: 'https://www.linkedin.com/',
-  github: 'https://github.com/'
-};
-document.getElementById('emailLink').href = `mailto:${portfolioContact.email}`;

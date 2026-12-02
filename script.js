@@ -35,19 +35,34 @@ const projectData = {
   wireshark: {
     kicker: "PROJECT 02 / NETWORK ANALYSIS",
     title: "Wireshark Traffic Review",
-    description: "I analysed captured network traffic in Wireshark to understand how hosts communicate and to separate what the capture shows from assumptions.",
-    stepsTitle: "What I looked at",
+    description: "I captured live network traffic on my own Windows 11 laptop with Wireshark and analysed it protocol by protocol, to separate normal behaviour from anything that would need a closer look.",
+    stepsTitle: "What I did",
     steps: [
-      "DNS queries and the responses that came back.",
-      "TCP communication between endpoints, including connection setup.",
-      "Packet details, endpoints and protocol behaviour across the capture."
+      "Ran two live captures with Wireshark 4.6.8 and Npcap: 579 packets (47.66 s) of general web traffic and 178 packets (23.30 s) focused on DNS.",
+      "Followed TCP three-way handshakes, checking ports, sequence and acknowledgement numbers, and flags.",
+      "Examined TLS Client Hello and Server Hello messages, the Server Name Indication (SNI), and the negotiated cipher suites.",
+      "Analysed DNS A, AAAA, PTR and HTTPS records over IPv4 and IPv6, including transaction IDs, TTLs, response times and NXDOMAIN answers.",
+      "Identified QUIC and HTTP/3 traffic on UDP port 443, including DNS-over-HTTPS to Google Public DNS.",
+      "Isolated TCP retransmissions, duplicate ACKs, SACK and resets with display filters such as tcp.analysis.retransmission and tcp.flags.reset==1."
     ],
-    findingsTitle: "",
-    findings: [],
-    image: null,
-    noteLabel: "Write-up:",
-    note: "The full write-up, with screenshots and the display filters I used, is coming soon on GitHub.",
-    links: []
+    findingsTitle: "What I found",
+    findings: [
+      "All 12 observed TLS sessions negotiated TLS 1.3, so the application data could not be inspected directly.",
+      "Metadata stayed visible: destination IPs, ports, hostnames from SNI, and traffic timing.",
+      "DNS-over-HTTPS over QUIC showed how encrypted DNS can hide queries from ordinary DNS filters.",
+      "Retransmissions and duplicate ACKs were checked in context. Neither capture showed evidence of malicious activity."
+    ],
+    image: {
+      src: RAW + "/Wireshark-Network-Traffic-Analysis/main/Screenshots/TLS-Analysis.png",
+      alt: "Wireshark showing one TCP stream: the three-way handshake followed by a TLS 1.3 Client Hello and Server Hello",
+      caption: "One TCP stream (tcp.stream eq 2): the handshake, then the TLS 1.3 exchange."
+    },
+    noteLabel: "Scope:",
+    note: "Both captures came from my own laptop over Wi-Fi. Encrypted payloads were not inspected, so the analysis relies on headers and metadata.",
+    links: [
+      { label: "View on GitHub", href: REPO + "/Wireshark-Network-Traffic-Analysis" },
+      { label: "Read the report (PDF)", href: REPO + "/Wireshark-Network-Traffic-Analysis/blob/main/Wireshark_Project_Report.pdf" }
+    ]
   },
   splunk: {
     kicker: "PROJECT 03 / SIEM MONITORING",

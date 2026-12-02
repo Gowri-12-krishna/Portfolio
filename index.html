@@ -89,11 +89,6 @@
           <div class="project-art art-splunk"><div class="splunk-bars"><span style="height:38%"></span><span style="height:70%"></span><span style="height:46%"></span><span style="height:84%"></span><span style="height:58%"></span><span style="height:95%"></span><span style="height:48%"></span><span style="height:66%"></span><span style="height:32%"></span><span style="height:77%"></span></div><div class="splunk-caption">EVENTS OVER TIME <span>SIMULATED</span></div></div>
           <div class="project-content"><p class="project-type">SIEM / LOG MONITORING</p><h3>Splunk Monitoring Dashboard</h3><p>Built a Splunk monitoring dashboard using simulated authentication logs. Created KPI panels and investigation visualizations to review failed login activity, source IP addresses, targeted accounts, and failure reasons.</p><div class="tags project-tags"><span>Splunk</span><span>SPL</span><span>SIEM monitoring</span><span>Dashboard visualization</span></div><button class="text-link project-detail-btn" data-project="splunk">View lab outline <span>↗</span></button></div>
         </article>
-        <article class="project-card">
-          <div class="project-top"><span class="project-number">PROJECT 04</span><span class="project-status">PLANNED</span></div>
-          <div class="project-art art-phishing"><div class="mail-card"><span class="mail-icon">✉</span><div><b>Suspicious email</b><small>Header · URL · Sender</small></div><span class="mail-warning">!</span></div><div class="scan-line"></div></div>
-          <div class="project-content"><p class="project-type">THREAT ANALYSIS</p><h3>Phishing Email Triage</h3><p>Review a safely prepared sample email, identify suspicious indicators, explain the user risk, and recommend containment and reporting steps.</p><div class="tags project-tags"><span>Phishing</span><span>IOC review</span><span>Risk communication</span></div><button class="text-link project-detail-btn" data-project="phishing">View lab outline <span>↗</span></button></div>
-        </article>
       </div>
     </section>
 
@@ -125,8 +120,11 @@
     <section class="project-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button class="modal-close" id="modalClose" aria-label="Close project details">×</button>
       <p class="section-kicker" id="modalKicker">LAB OUTLINE</p><h2 id="modalTitle">Project title</h2><p id="modalDescription"></p>
-      <h3>Suggested workflow</h3><ol id="modalSteps"></ol>
-      <div class="modal-tip"><strong>Evidence to save:</strong> <span id="modalEvidence"></span></div>
+      <h3 id="modalStepsTitle">What I did</h3><ol id="modalSteps"></ol>
+      <h3 id="modalFindingsTitle">What I found</h3><ul id="modalFindings"></ul>
+      <figure class="modal-figure" id="modalFigure" hidden><img id="modalImage" alt="" loading="lazy"><figcaption id="modalCaption"></figcaption></figure>
+      <div class="modal-tip" id="modalTip"><strong id="modalNoteLabel"></strong> <span id="modalNote"></span></div>
+      <div class="modal-links" id="modalLinks" hidden></div>
       <button class="button button-primary" id="modalDone">Got it</button>
     </section>
   </div>

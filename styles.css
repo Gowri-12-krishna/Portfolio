@@ -67,3 +67,12 @@
     min-width: 112px;
   }
 }
+/* Project links and project details popup */
+.project-links { display: flex; flex-wrap: wrap; gap: 18px; align-items: center; margin-top: 17px; }
+.project-links .text-link { margin-top: 0; text-decoration: none; }
+.project-modal ul { padding-left: 20px; color: #a8bad0; font-size: 11px; line-height: 2; }
+.modal-figure { margin: 20px 0 0; }
+.modal-figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+.modal-figure figcaption { color: var(--muted); font-size: 10px; margin-top: 8px; }
+.modal-links { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 20px; }
+.modal-links .button { padding: 10px 14px; font-size: 11px; text-decoration: none; }

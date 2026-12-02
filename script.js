@@ -81,24 +81,6 @@ const projectData = {
       { label: "View on GitHub", href: REPO + "/Splunk-SOC-Monitoring-Dashboard" },
       { label: "Read the report (PDF)", href: REPO + "/Splunk-SOC-Monitoring-Dashboard/blob/main/Splunk_SOC_Authentication_Monitoring_Report_v2.pdf" }
     ]
-  },
-  phishing: {
-    kicker: "PROJECT 04 / PLANNED",
-    title: "Phishing Email Triage",
-    description: "My next project: triaging a safely prepared sample email, identifying suspicious indicators, and explaining the risk to a user.",
-    stepsTitle: "Planned approach",
-    steps: [
-      "Use a training email sample or a clearly fictional message, never a real sensitive email.",
-      "Inspect the sender name and address, reply-to, language, urgency, link destinations, and headers.",
-      "Record the indicators and any harmless explanations, without visiting suspicious links.",
-      "Recommend reporting, blocking or containment, and how to tell the user."
-    ],
-    findingsTitle: "",
-    findings: [],
-    image: null,
-    noteLabel: "Status:",
-    note: "Planned. Not started yet.",
-    links: []
   }
 };
 
